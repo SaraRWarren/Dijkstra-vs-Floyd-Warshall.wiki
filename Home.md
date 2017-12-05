@@ -1,0 +1,3 @@
+## **Welcome to the Dijkstra vs Floyd-Warshall wiki!**
+
+This project explores the shortest path problem in directed graphs and compares the performance of Dijkstra’s and Floyd-Warshall’s algorithms to solve all pairs of each graph. Both algorithms have a time complexity of O(n3), and are tested on a variety of different graph types, as well as an increasing number of vertices. This experiment takes 39 graphs, ranging from 50 to 5000 vertices, and tests for the CPU ticks in seconds it takes for each graph to be solved by each algorithm. Testing is done on the CSE machines for consistency, as different CPU’s can change the time results. The purpose for this experiment is to find which algorithm fares better than computing both small and large amounts of vertices.
